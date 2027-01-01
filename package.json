@@ -88,7 +88,7 @@
     "waku-jotai": "link:"
   },
   "peerDependencies": {
-    "jotai": ">=3.0.0",
+    "jotai": ">=3.2.0",
     "react": ">=19.0.0",
     "waku": ">=1.0.0-rc.4"
   },

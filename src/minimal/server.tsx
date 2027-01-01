@@ -2,9 +2,9 @@ import { cache } from 'react';
 import type { ReactNode } from 'react';
 import type { Atom } from 'jotai/vanilla';
 import {
-  INTERNAL_buildStoreRev4 as buildStore,
-  INTERNAL_getBuildingBlocksRev4 as getBuildingBlocks,
-  INTERNAL_initializeStoreHooksRev4 as initializeStoreHooks,
+  INTERNAL_buildStoreRev5 as buildStore,
+  INTERNAL_getBuildingBlocksRev5 as getBuildingBlocks,
+  INTERNAL_initializeStoreHooksRev5 as initializeStoreHooks,
   INTERNAL_KEY_atomStateMap as KEY_atomStateMap,
   INTERNAL_KEY_storeHooks as KEY_storeHooks,
 } from 'jotai/vanilla/internals';
